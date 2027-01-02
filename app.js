@@ -15,4 +15,3 @@ function sendForm(form, heading) {
 }
 sendForm(document.getElementById("booking"), "New service booking");
 sendForm(document.getElementById("worker"), "New worker registration");
-sendForm(document.getElementById("worker"), "New worker registration");
