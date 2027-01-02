@@ -1,5 +1,5 @@
 // Replace this number with the official R K Tiles & Granite WhatsApp number, including country code.
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const WHATSAPP_NUMBER = "919553182860";
 function sendForm(form, heading) {
   form.addEventListener("submit", e => {
     e.preventDefault();
